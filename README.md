@@ -14,14 +14,13 @@
  Courses:
 - Git Tutorial – Great Learning Academy  
 - Intro to GitHub – GitHub Skills 
-- Git & GitHub Essentials - IBM
 
 **🐍 Phase 1: Basic Coding & Python**  
-Course: Programming for Everybody – Coursera  
-
+Courses: 
+- Programming for Everybody – Coursera  
+- CS50 in Python – edX  
 **🌐 Phase 2: CS & Networking Basics**  
 Courses:  
-- CS50 in Python – edX  
 - Crash Course Computer Science – Saylor Academy  
 - Networking Basics – Cisco Skills for All
 
