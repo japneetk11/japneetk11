@@ -17,8 +17,8 @@
 
 **🐍 Phase 1: Basic Coding & Python**  
 Courses: 
-- Programming for Everybody – Coursera  
-- CS50 in Python – edX  
+- CS50's Introduction to Programming with Python
+    
 **🌐 Phase 2: CS & Networking Basics**  
 Courses:  
 - Crash Course Computer Science – Saylor Academy  
