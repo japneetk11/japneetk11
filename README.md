@@ -1,64 +1,17 @@
 # 👋 Hey, I'm Japneet!
 
-🔐 I'm a cybersecurity enthusiast currently working through a structured self-learning roadmap to build strong, real-world skills in tech and security.
+🎓 First-year B.Tech CSE student at PUCEIT, Mohali
 
-💡 I'm especially interested in entry-level roles like:
-- SOC Analyst
-- GRC Analyst
+🔐 Cybersecurity enthusiast exploring **blue teaming**
 
-🧭 Here's what I'm currently focused on:
-
-### 📌 Cybersecurity Roadmap (2025)
-
-**🧩 Pre-Phase 1: Git + GitHub Setup**  
- Courses:
-- Git Tutorial – Great Learning Academy  
-- Intro to GitHub – GitHub Skills 
-
-**🐍 Phase 1: Basic Coding & Python**  
-Courses: 
-- CS50's Introduction to Programming with Python
-    
-**🌐 Phase 2: CS & Networking Basics**  
-Courses:  
-- Crash Course Computer Science – Saylor Academy  
-- Networking Basics – Cisco Skills for All
-
-**🔐 Phase 3: Cybersecurity Fundamentals**  
-Courses:  
-- IBM Cybersecurity Fundamentals – Coursera  
-- Intro to IT & Cybersecurity – Cybrary
-
-**🖧 Phase 4: Advanced Networking + Systems**  
-Courses:  
-- Cisco Networking Basics – Coursera  
-- Computer Networking – Saylor Academy
-
-**🐧 Phase 5: Linux, Python & Command Line for Cyber**  
-Courses:  
-- Linux for Beginners – Cybrary  
-- Command Line (Google IT Support) – Coursera  
-- Python for Cybersecurity – TryHackMe
-
-### 📫 Let's Connect!
-- [LinkedIn](www.linkedin.com/in/japneet-kaur-b70935377)
+🎯 Interested in **SOC Analyst** roles
 
 ---
 
-⚡ I believe in learning by doing — building small projects, understanding how systems work, and contributing to real-world security challenges.
+I'm a curious, self-driven learner who likes understanding how systems work and how to keep them safe. I'm building my foundation in Python, Linux and networking, and learning how attacks are spotted and investigated. I believe in learning by doing, one step at a time.
 
+---
 
-<!--
-**japneet1109/japneet1109** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 📫 Let's Connect!
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[LinkedIn](https://www.linkedin.com/in/japneet-kaur-11x/)
